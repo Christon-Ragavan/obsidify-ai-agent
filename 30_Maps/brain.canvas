@@ -1,0 +1,254 @@
+{
+ "nodes": [
+  {
+   "id": "index",
+   "type": "file",
+   "file": "30_Maps/_Index.md",
+   "x": 20,
+   "y": -320,
+   "width": 300,
+   "height": 70,
+   "color": "6"
+  },
+  {
+   "id": "g-lob",
+   "type": "group",
+   "label": "LOB prediction",
+   "x": -420,
+   "y": -120,
+   "width": 340,
+   "height": 420,
+   "color": "4"
+  },
+  {
+   "id": "g-tl",
+   "type": "group",
+   "label": "Transfer learning",
+   "x": 0,
+   "y": -120,
+   "width": 340,
+   "height": 420,
+   "color": "5"
+  },
+  {
+   "id": "g-data",
+   "type": "group",
+   "label": "Datasets & benchmarks",
+   "x": 420,
+   "y": -120,
+   "width": 340,
+   "height": 420,
+   "color": "3"
+  },
+  {
+   "id": "moc-lob",
+   "type": "file",
+   "file": "30_Maps/LOB Prediction MOC.md",
+   "x": -380,
+   "y": -80,
+   "width": 260,
+   "height": 60,
+   "color": "4"
+  },
+  {
+   "id": "moc-tl",
+   "type": "file",
+   "file": "30_Maps/Transfer Learning MOC.md",
+   "x": 40,
+   "y": -80,
+   "width": 260,
+   "height": 60,
+   "color": "5"
+  },
+  {
+   "id": "moc-data",
+   "type": "file",
+   "file": "30_Maps/Datasets & Benchmarks MOC.md",
+   "x": 460,
+   "y": -80,
+   "width": 260,
+   "height": 60,
+   "color": "3"
+  },
+  {
+   "id": "c-lob",
+   "type": "file",
+   "file": "20_Concepts/Limit Order Book.md",
+   "x": -380,
+   "y": 40,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-mid",
+   "type": "file",
+   "file": "20_Concepts/Mid-Price Prediction.md",
+   "x": -380,
+   "y": 140,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-ns",
+   "type": "file",
+   "file": "20_Concepts/Non-Stationarity.md",
+   "x": -380,
+   "y": 220,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-tl",
+   "type": "file",
+   "file": "20_Concepts/Transfer Learning.md",
+   "x": 40,
+   "y": 40,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-da",
+   "type": "file",
+   "file": "20_Concepts/Domain Adaptation.md",
+   "x": 40,
+   "y": 140,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-pt",
+   "type": "file",
+   "file": "20_Concepts/Pre-training and Fine-tuning.md",
+   "x": 40,
+   "y": 220,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-fi",
+   "type": "file",
+   "file": "20_Concepts/FI-2010.md",
+   "x": 460,
+   "y": 40,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-lobster",
+   "type": "file",
+   "file": "20_Concepts/LOBSTER.md",
+   "x": 460,
+   "y": 140,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "gaps",
+   "type": "file",
+   "file": "30_Maps/Research Gaps.md",
+   "x": 20,
+   "y": 380,
+   "width": 300,
+   "height": 70,
+   "color": "1"
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-index-moc-lob",
+   "fromNode": "index",
+   "toNode": "moc-lob"
+  },
+  {
+   "id": "e-index-moc-tl",
+   "fromNode": "index",
+   "toNode": "moc-tl"
+  },
+  {
+   "id": "e-index-moc-data",
+   "fromNode": "index",
+   "toNode": "moc-data"
+  },
+  {
+   "id": "e-moc-lob-c-lob",
+   "fromNode": "moc-lob",
+   "toNode": "c-lob"
+  },
+  {
+   "id": "e-moc-lob-c-mid",
+   "fromNode": "moc-lob",
+   "toNode": "c-mid"
+  },
+  {
+   "id": "e-moc-lob-c-ns",
+   "fromNode": "moc-lob",
+   "toNode": "c-ns"
+  },
+  {
+   "id": "e-moc-tl-c-tl",
+   "fromNode": "moc-tl",
+   "toNode": "c-tl"
+  },
+  {
+   "id": "e-moc-tl-c-da",
+   "fromNode": "moc-tl",
+   "toNode": "c-da"
+  },
+  {
+   "id": "e-moc-tl-c-pt",
+   "fromNode": "moc-tl",
+   "toNode": "c-pt"
+  },
+  {
+   "id": "e-moc-data-c-fi",
+   "fromNode": "moc-data",
+   "toNode": "c-fi"
+  },
+  {
+   "id": "e-moc-data-c-lobster",
+   "fromNode": "moc-data",
+   "toNode": "c-lobster"
+  },
+  {
+   "id": "e-c-mid-c-lob",
+   "fromNode": "c-mid",
+   "toNode": "c-lob",
+   "label": "predicts from"
+  },
+  {
+   "id": "e-c-da-c-tl",
+   "fromNode": "c-da",
+   "toNode": "c-tl",
+   "label": "is a form of"
+  },
+  {
+   "id": "e-c-ns-c-da",
+   "fromNode": "c-ns",
+   "toNode": "c-da",
+   "label": "motivates"
+  },
+  {
+   "id": "e-c-tl-c-mid",
+   "fromNode": "c-tl",
+   "toNode": "c-mid",
+   "label": "applied to"
+  },
+  {
+   "id": "e-c-fi-c-lob",
+   "fromNode": "c-fi",
+   "toNode": "c-lob",
+   "label": "contains"
+  },
+  {
+   "id": "e-c-lobster-c-lob",
+   "fromNode": "c-lobster",
+   "toNode": "c-lob",
+   "label": "reconstructs"
+  },
+  {
+   "id": "e-index-gaps",
+   "fromNode": "index",
+   "toNode": "gaps"
+  }
+ ]
+}
