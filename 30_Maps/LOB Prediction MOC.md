@@ -13,6 +13,8 @@ tags: [map]
 - [[Handcrafted LOB Features]]
 - [[Feature Normalisation]]
 - [[Backtesting]]
+- [[Order Flow Imbalance]]
+- [[Price Impact]]
 
 ## Models
 - [[LSTM]]
@@ -24,6 +26,9 @@ tags: [map]
 
 ## Papers
 <!-- Agent adds papers here, grouped by approach (CNN/LSTM, transformers, ...) -->
+### Order flow & price impact (linear, explanatory)
+- 📚 [[2026-12-06_cont_price-impact-of-order-book-events]]: Cont, Kukanov & Stoikov (2014). [[Order Flow Imbalance]] at the best quotes explains 65% of 10-second mid-price changes across 50 US stocks (trade imbalance: 32%), with slope ≈ c / depth. Contemporaneous, not a forecast: the one-parameter baseline deep models should beat.
+
 ### Linear & kernel baselines (hand-crafted features)
 - 📚 [[2026-12-03_ntakaris_benchmark-dataset-mid-price-forecasting]]: Ntakaris et al. (2018). Ridge regression and an RBF network on 144 hand-crafted features; the original [[FI-2010]] baselines (F1 ≈ 0.41–0.46 at best).
 

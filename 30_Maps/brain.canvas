@@ -17,7 +17,7 @@
    "x": -420,
    "y": -120,
    "width": 340,
-   "height": 1380,
+   "height": 1700,
    "color": "4"
   },
   {
@@ -27,7 +27,7 @@
    "x": 0,
    "y": -120,
    "width": 340,
-   "height": 1380,
+   "height": 1700,
    "color": "5"
   },
   {
@@ -37,7 +37,7 @@
    "x": 420,
    "y": -120,
    "width": 340,
-   "height": 1380,
+   "height": 1700,
    "color": "3"
   },
   {
@@ -147,7 +147,7 @@
    "type": "file",
    "file": "30_Maps/Research Gaps.md",
    "x": 20,
-   "y": 1300,
+   "y": 1620,
    "width": 300,
    "height": 70,
    "color": "1"
@@ -340,6 +340,42 @@
    "file": "20_Concepts/Self-Supervised Learning.md",
    "x": 40,
    "y": 640,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "p-cont-2014",
+   "type": "file",
+   "file": "10_Papers/2026-12-06_cont_price-impact-of-order-book-events.md",
+   "x": -380,
+   "y": 1260,
+   "width": 260,
+   "height": 90
+  },
+  {
+   "id": "c-ofi",
+   "type": "file",
+   "file": "20_Concepts/Order Flow Imbalance.md",
+   "x": -380,
+   "y": 1380,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-impact",
+   "type": "file",
+   "file": "20_Concepts/Price Impact.md",
+   "x": -380,
+   "y": 1480,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "c-taq",
+   "type": "file",
+   "file": "20_Concepts/NYSE TAQ.md",
+   "x": 460,
+   "y": 1080,
    "width": 260,
    "height": 60
   }
@@ -880,6 +916,99 @@
    "id": "e-moc-tl-c-ssl",
    "fromNode": "moc-tl",
    "toNode": "c-ssl"
+  },
+  {
+   "id": "e-p-cont-2014-c-ofi",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-ofi",
+   "label": "introduces"
+  },
+  {
+   "id": "e-p-cont-2014-c-impact",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-impact",
+   "label": "measures (slope ≈ c / depth)"
+  },
+  {
+   "id": "e-p-cont-2014-c-taq",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-taq",
+   "label": "evaluates on"
+  },
+  {
+   "id": "e-p-cont-2014-c-lob",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-lob",
+   "label": "uses (Level I)"
+  },
+  {
+   "id": "e-p-cont-2014-c-mid",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-mid",
+   "label": "explains concurrently (R² 65%)"
+  },
+  {
+   "id": "e-p-cont-2014-c-hand",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-hand",
+   "label": "defines a feature for"
+  },
+  {
+   "id": "e-p-cont-2014-c-norm",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-norm",
+   "label": "motivates depth scaling"
+  },
+  {
+   "id": "e-p-cont-2014-c-um",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-um",
+   "label": "linear precursor of"
+  },
+  {
+   "id": "e-p-cont-2014-c-ns",
+   "fromNode": "p-cont-2014",
+   "toNode": "c-ns",
+   "label": "intraday seasonality"
+  },
+  {
+   "id": "e-p-cont-2014-p-sirignano-2019",
+   "fromNode": "p-cont-2014",
+   "toNode": "p-sirignano-2019",
+   "label": "precursor (shared author Cont)"
+  },
+  {
+   "id": "e-p-cont-2014-p-ntakaris-2018",
+   "fromNode": "p-cont-2014",
+   "toNode": "p-ntakaris-2018",
+   "label": "feature missing from FI-2010"
+  },
+  {
+   "id": "e-c-impact-c-ofi",
+   "fromNode": "c-impact",
+   "toNode": "c-ofi",
+   "label": "driven by"
+  },
+  {
+   "id": "e-c-ofi-c-hand",
+   "fromNode": "c-ofi",
+   "toNode": "c-hand",
+   "label": "a type of"
+  },
+  {
+   "id": "e-moc-lob-c-ofi",
+   "fromNode": "moc-lob",
+   "toNode": "c-ofi"
+  },
+  {
+   "id": "e-moc-lob-c-impact",
+   "fromNode": "moc-lob",
+   "toNode": "c-impact"
+  },
+  {
+   "id": "e-moc-data-c-taq",
+   "fromNode": "moc-data",
+   "toNode": "c-taq"
   }
  ]
 }

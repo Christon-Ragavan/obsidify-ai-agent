@@ -9,11 +9,13 @@ tags: [map]
 - [[LOBSTER]]
 - LOB-2021 / LOB-2022 (Nasdaq via LOBSTER, defined in [[LOBCAST]], not released)
 - [[London Stock Exchange]] (proprietary)
+- [[NYSE TAQ]] (US consolidated trades and best quotes, Level I)
 
 ## Venues
 - [[Nasdaq Nordic]] (source of FI-2010)
 - [[London Stock Exchange]]
 - US Nasdaq via [[LOBSTER]]
+- US consolidated tape (NBBO) via [[NYSE TAQ]]
 
 ## Protocol concepts
 - [[Walk-Forward Validation]]
@@ -37,5 +39,6 @@ tags: [map]
 | [[2026-12-03_ntakaris_benchmark-dataset-mid-price-forecasting\|Ntakaris et al. 2018 (FI-2010)]] | [[FI-2010]] ([[Nasdaq Nordic]]) | 5 Helsinki stocks | 1–14 June 2010 | next-day only (anchored folds); no cross-stock |
 | [[2026-12-04_prata_lob-based-deep-learning-benchmark\|Prata et al. 2024 (LOBCAST)]] | [[FI-2010]] · [[LOBSTER]] (LOB-2021, LOB-2022) | 5 Nordic · 6 Nasdaq stocks (pooled) | 2010 · Jul 2021 · Feb 2022 | cross-dataset by retraining (architecture ranking, not weights); no cross-stock, no 2021 → 2022 test |
 | [[2026-12-05_wallbridge_transformers-for-limit-order-books\|Wallbridge 2020 (TransLOB)]] | [[FI-2010]] ([[Nasdaq Nordic]]) | 5 Helsinki stocks (pooled) | June 2010 (train days 1–7, test 8–10) | none (in-domain only; generalisation left to future work) |
+| [[2026-12-06_cont_price-impact-of-order-book-events\|Cont, Kukanov & Stoikov 2014 (OFI)]] | [[NYSE TAQ]] (Level I, NBBO) | 50 random S&P 500 stocks | April 2010 (21 days) | none as such: per-stock regressions, same form across stocks; no pooling, no out-of-sample test |
 
 Back to [[_Index]]
