@@ -22,6 +22,22 @@ Don't branch from `main`, because concept notes and the canvas would conflict. B
 and open the new PR **with that branch as its base**. Start the PR body with `⛓ Builds on #<n>. Merge that one first.`
 When the earlier PR is merged and its branch deleted, GitHub moves the new PR onto `main` by itself.
 
+### Repair the chain after a squash merge
+GitHub moves the base, but it does not remove the merged PR's commit from the branches above it. After a **squash** or
+**rebase** merge, that old commit and `main`'s new copy of it touch the same MOCs, concepts and canvas, so the next PR conflicts.
+Fix this at the start of every run (Sync step), before writing anything:
+1. Fetch `main` and every open `claude/paper-*` branch. Walk the chain from the PR whose base is `main` upwards.
+2. For each branch, list its commits not on its base (`git log <base>..<branch>`). If one of them is a commit whose PR is
+   already merged (its content is already on `main`), the branch needs repair.
+3. Repair bottom-up with `git rebase --onto <new base> <old tip of the branch below> <branch>`, where the new base is `main`
+   for the bottom PR and the repaired branch below for the rest. Each branch should then carry only its own commit.
+4. Check that each repaired branch has exactly the same files as before (`git diff <old tip> <new tip>` is empty) and that
+   `30_Maps/brain.canvas` is still valid JSON, then `git push --force-with-lease` the `claude/` branches only.
+5. Confirm every open agent PR reports mergeable/clean. If a rebase stops on a real conflict, abort it, change nothing, and
+   tell Christon which PR and files are affected.
+
+Tip for Christon: merging agent PRs with **"Create a merge commit"** (not "Squash and merge") avoids the problem entirely.
+
 ## Folder structure
 ```
 00_Inbox/            quick captures; reading_queue.md (backlog of papers to read)
@@ -55,6 +71,7 @@ including aliases in the frontmatter.
 
 ## Daily research run (06:00 Europe/Berlin)
 1. **Sync.** Fetch `main` and list open PRs from `claude/` branches (see "When an earlier agent PR is still open").
+   Repair the chain if needed (see "Repair the chain after a squash merge").
    Collect all `arxiv_id`s in `10_Papers/`, both on `main` and on open agent branches, so you don't add a paper twice.
 2. **Check on Christon.** Find papers with `status: read` that have no blog draft yet. Look on `main` and on `cn_notes/obsidian_session`.
    For each, create `40_Blog_Drafts/YYYY-MM-DD_slug.md` from `Templates/Blog Draft.md`, using his "My notes" plus the paper note.
