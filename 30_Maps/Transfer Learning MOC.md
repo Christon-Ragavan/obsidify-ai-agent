@@ -11,6 +11,7 @@ tags: [map]
 - [[Self-Supervised Learning]]
 - [[Universal Model]]
 - [[Feature Normalisation]] (per-asset scaling as the simplest adaptation)
+- [[Order Flow Imbalance]] (depth-scaled, a candidate stock-invariant feature)
 
 ## Transfer settings in LOB research
 - Cross-asset (stock → stock)
@@ -23,6 +24,7 @@ tags: [map]
 ### Cross-asset
 - 📚 [[2026-12-01_sirignano_universal-features-of-price-formation]]: Sirignano & Cont (2019). Pooled model beats stock-specific models on 25/25 unseen stocks (+1.45% accuracy). Zero-shot, no fine-tuning.
 - 📚 [[2026-12-02_zhang_deeplob]]: Zhang, Zohren & Roberts (2019). DeepLOB trained on 5 LSE stocks, tested on 5 unseen ones: accuracy drops by 1.55 / 0.49 / 0.06 points at k = 20 / 50 / 100. No target-trained baseline.
+- 📚 [[2026-12-06_cont_price-impact-of-order-book-events]]: Cont, Kukanov & Stoikov (2014). A linear precursor: the same OFI → price relation holds across 50 US stocks with slope ≈ c / depth (λ̂ = 0.98), but it is fitted per stock and ĉ varies. A shared form, not a shared parameter. Pooled zero-shot use never tested.
 
 ### Cross-market (by retraining: does the recipe transfer?)
 - 📚 [[2026-12-04_prata_lob-based-deep-learning-benchmark]]: Prata et al. (2024). 15 architectures retrained on Nasdaq 2021/2022 after FI-2010. FI-2010 rankings don't carry over: the F1 spread shrinks from ≈ 40 to ≈ 8 points and the top model loses ≈ 20 points. No weights are transferred.
@@ -31,6 +33,7 @@ tags: [map]
 - 📚 [[2026-12-05_wallbridge_transformers-for-limit-order-books]]: Wallbridge (2020). A from-scratch LOB Transformer that overfits FI-2010 and is sensitive to initialisation. The paper argues models "should implement self-supervision as pretraining". No transfer test: the "before" picture for a pre-training chapter.
 
 ### Cross-regime / cross-time
+- 📚 [[2026-12-06_cont_price-impact-of-order-book-events]]: intraday regime shift. Price impact is ~5× higher at the open than at the close, and conditioning on depth explains it: adaptation by an observable covariate.
 - 📚 [[2026-12-03_ntakaris_benchmark-dataset-mid-price-forecasting]]: Ntakaris et al. (2018). FI-2010's anchored folds test each model on the next unseen day, but within 10 days of one month: a cross-time test in name only. No cross-stock test.
 - 📚 [[2026-12-01_sirignano_universal-features-of-price-formation]]: same model stays accurate on Jan–Mar 2017 without recalibration (trained Jan 2014 – May 2015).
 

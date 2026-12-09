@@ -12,4 +12,10 @@ Before writing a note, the agent checks each item's details (authors, year, link
 - [x] Ntakaris et al. (2018), *Benchmark dataset for mid-price forecasting of limit order book data with machine learning methods* (FI-2010)
 - [x] Prata et al. (2024), *LOB-based deep learning models for stock price trend prediction: a benchmark study* (LOBCAST)
 - [x] Wallbridge (2020), *Transformers for limit order books* (TransLOB)
-- [ ] Cont, Kukanov & Stoikov (2014), *The price impact of order book events* (order flow imbalance)
+- [x] Cont, Kukanov & Stoikov (2014), *The price impact of order book events* (order flow imbalance)
+
+## Agent suggestions (not in the queue until Christon moves them up)
+The queue above is now empty. These come up again and again in the daily searches. Turn one into a `- [ ]` item above to approve it.
+- Shabashev (2026), *Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting*, arXiv 2611.14117. Pre-train → fine-tune on order flow, with a cross-asset section (listed in the 5 Dec log and returned again by the 6 Dec searches; not yet read).
+- *Understanding the Inner Workings of a State-Space Foundation Model for Limit Order Books*, arXiv 2610.28753 (title seen in search results only; authors not checked).
+- *What Do Foundation Models for Market Microstructure Learn? A Controlled Study with Synthetic Limit Order Books*, arXiv 2610.20104 (title seen in search results only; authors not checked).

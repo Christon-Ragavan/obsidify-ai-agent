@@ -14,6 +14,7 @@ Hand-crafted features encode assumptions about what matters, and some are scale-
 ## Papers
 - [[2026-12-03_ntakaris_benchmark-dataset-mid-price-forecasting]]: 144 features in 9 groups (u1–u9) following Kercheval & Zhang (2015); no order-flow features.
 - [[2026-12-02_zhang_deeplob]]: argues against hand-crafted features and uses only the raw 40 level prices and volumes.
+- [[2026-12-06_cont_price-impact-of-order-book-events]]: defines [[Order Flow Imbalance]], the hand-built feature with the strongest documented link to short-horizon price moves (R² 65% vs 32% for trade imbalance). Its slope scales with 1 / depth, so OFI ÷ depth is a candidate scale-free feature for transfer.
 
 ## Related concepts
-[[Limit Order Book]] · [[Feature Normalisation]] · [[DeepLOB]] · [[FI-2010]]
+[[Limit Order Book]] · [[Feature Normalisation]] · [[DeepLOB]] · [[FI-2010]] · [[Order Flow Imbalance]]

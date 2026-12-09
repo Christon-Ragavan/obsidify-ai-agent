@@ -17,6 +17,7 @@ LOB prices and volumes live on very different scales across stocks and over time
 - [[2026-12-01_sirignano_universal-features-of-price-formation]]: reports that normalisation did not help the universal model.
 - [[2026-12-04_prata_lob-based-deep-learning-benchmark]]: z-score normalises its LOBSTER datasets (statistics window not checked); finds raw LOB features worked better than the stationary features CNNLSTM's authors recommended.
 - [[2026-12-05_wallbridge_transformers-for-limit-order-books]]: z-scores with the previous day's mean and standard deviation (past-only, per day). Not ablated.
+- [[2026-12-06_cont_price-impact-of-order-book-events]]: suggests a mechanism-based normalisation. Price impact scales as 1 / depth (λ̂ = 0.98), so dividing order flow by average depth puts stocks on a common impact scale.
 
 ## Related concepts
-[[Domain Adaptation]] · [[Non-Stationarity]] · [[Handcrafted LOB Features]] · [[FI-2010]]
+[[Domain Adaptation]] · [[Non-Stationarity]] · [[Handcrafted LOB Features]] · [[FI-2010]] · [[Order Flow Imbalance]]
